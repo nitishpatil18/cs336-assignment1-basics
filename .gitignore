@@ -161,3 +161,9 @@ cython_debug/
 
 .ruff_cache/
 *.zip
+data/
+checkpoints/
+test_results.xml
+*.pt
+*.bin
+.DS_Store

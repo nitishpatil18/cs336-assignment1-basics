@@ -1,0 +1,27 @@
+step     0 | lr 0.00e+00 | train_loss 9.2746 | val_loss 9.2762 | 36.9s
+step    40 | lr 3.00e-04 | train_loss 5.6122 | val_loss 5.5895 | 270.3s
+step    80 | lr 2.99e-04 | train_loss 4.0357 | val_loss 4.0544 | 558.6s
+step   120 | lr 2.95e-04 | train_loss 3.5822 | val_loss 3.5944 | 849.3s
+step   160 | lr 2.90e-04 | train_loss 3.3277 | val_loss 3.3006 | 1137.0s
+step   200 | lr 2.82e-04 | train_loss 3.1593 | val_loss 3.1423 | 1417.0s
+step   240 | lr 2.72e-04 | train_loss 2.9958 | val_loss 3.0232 | 1717.7s
+step   280 | lr 2.60e-04 | train_loss 2.8717 | val_loss 2.8934 | 1979.1s
+step   320 | lr 2.47e-04 | train_loss 2.7766 | val_loss 2.7976 | 2234.9s
+step   360 | lr 2.32e-04 | train_loss 2.7120 | val_loss 2.7713 | 2513.1s
+step   400 | lr 2.17e-04 | train_loss 2.6525 | val_loss 2.7020 | 2791.4s
+step   440 | lr 2.00e-04 | train_loss 2.6039 | val_loss 2.6448 | 3034.8s
+step   480 | lr 1.83e-04 | train_loss 2.5457 | val_loss 2.6225 | 3271.2s
+step   520 | lr 1.65e-04 | train_loss 2.4941 | val_loss 2.5469 | 3543.9s
+step   560 | lr 1.47e-04 | train_loss 2.4658 | val_loss 2.5588 | 3762.7s
+step   600 | lr 1.30e-04 | train_loss 2.4466 | val_loss 2.5189 | 3986.3s
+step   640 | lr 1.13e-04 | train_loss 2.4073 | val_loss 2.4964 | 4238.3s
+step   680 | lr 9.75e-05 | train_loss 2.3903 | val_loss 2.4693 | 4470.5s
+step   720 | lr 8.28e-05 | train_loss 2.3795 | val_loss 2.4666 | 4739.1s
+step   760 | lr 6.95e-05 | train_loss 2.3572 | val_loss 2.4575 | 4956.7s
+step   800 | lr 5.79e-05 | train_loss 2.3596 | val_loss 2.4745 | 5181.5s
+step   840 | lr 4.81e-05 | train_loss 2.3181 | val_loss 2.4294 | 5396.2s
+step   880 | lr 4.03e-05 | train_loss 2.3378 | val_loss 2.4298 | 5609.8s
+step   920 | lr 3.46e-05 | train_loss 2.2911 | val_loss 2.4393 | 5832.1s
+step   960 | lr 3.12e-05 | train_loss 2.3152 | val_loss 2.4279 | 6050.3s
+step   999 | lr 3.00e-05 | train_loss 2.3026 | val_loss 2.3994 | 6276.6s
+saved checkpoint to checkpoints/bs64.pt

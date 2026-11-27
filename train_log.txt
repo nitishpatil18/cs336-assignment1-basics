@@ -1,0 +1,27 @@
+step     0 | lr 0.00e+00 | train_loss 9.2685 | val_loss 9.2666 | 17.5s
+step   200 | lr 3.00e-04 | train_loss 3.6057 | val_loss 3.5966 | 331.6s
+step   400 | lr 2.99e-04 | train_loss 2.8851 | val_loss 2.8972 | 683.0s
+step   600 | lr 2.95e-04 | train_loss 2.5869 | val_loss 2.6699 | 1148.6s
+step   800 | lr 2.90e-04 | train_loss 2.4195 | val_loss 2.4798 | 1568.8s
+step  1000 | lr 2.82e-04 | train_loss 2.2621 | val_loss 2.4116 | 2024.4s
+step  1200 | lr 2.72e-04 | train_loss 2.2023 | val_loss 2.3250 | 2396.6s
+step  1400 | lr 2.60e-04 | train_loss 2.0934 | val_loss 2.2430 | 2789.1s
+step  1600 | lr 2.47e-04 | train_loss 2.0053 | val_loss 2.1916 | 3199.6s
+step  1800 | lr 2.32e-04 | train_loss 1.9550 | val_loss 2.1679 | 3575.2s
+step  2000 | lr 2.17e-04 | train_loss 1.8856 | val_loss 2.1214 | 3940.1s
+step  2200 | lr 2.00e-04 | train_loss 1.8362 | val_loss 2.1063 | 4325.3s
+step  2400 | lr 1.83e-04 | train_loss 1.7789 | val_loss 2.0720 | 4704.2s
+step  2600 | lr 1.65e-04 | train_loss 1.7659 | val_loss 2.0381 | 5066.9s
+step  2800 | lr 1.47e-04 | train_loss 1.7083 | val_loss 2.0709 | 5424.2s
+step  3000 | lr 1.30e-04 | train_loss 1.6632 | val_loss 2.0523 | 5786.3s
+step  3200 | lr 1.13e-04 | train_loss 1.6839 | val_loss 2.0191 | 6170.5s
+step  3400 | lr 9.75e-05 | train_loss 1.6294 | val_loss 2.0544 | 6527.5s
+step  3600 | lr 8.28e-05 | train_loss 1.6007 | val_loss 2.0491 | 6914.4s
+step  3800 | lr 6.95e-05 | train_loss 1.5323 | val_loss 2.0287 | 7256.9s
+step  4000 | lr 5.79e-05 | train_loss 1.5621 | val_loss 2.0886 | 7630.0s
+step  4200 | lr 4.81e-05 | train_loss 1.5407 | val_loss 2.0384 | 8010.0s
+step  4400 | lr 4.03e-05 | train_loss 1.5202 | val_loss 2.0393 | 8373.8s
+step  4600 | lr 3.46e-05 | train_loss 1.4943 | val_loss 2.0387 | 8722.1s
+step  4800 | lr 3.12e-05 | train_loss 1.5176 | val_loss 2.0189 | 9086.0s
+step  4999 | lr 3.00e-05 | train_loss 1.4705 | val_loss 2.0145 | 9467.0s
+saved checkpoint to checkpoints/tinystories.pt
