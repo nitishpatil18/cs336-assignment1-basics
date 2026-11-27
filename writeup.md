@@ -54,7 +54,7 @@ OWT's tokenizer compresses better, consistent with its larger vocabulary giving 
 ## learning_rate (Section 7.2.2)
 Trained on the low-resource CPU config (batch_size=32, context_length=256, d_model=512, num_layers=4, num_heads=16, d_ff=1344, total_steps=5000, ~41M tokens processed), using a 20MB downsampled prefix of TinyStories-train (tokenized with the vocab_size=10000 tokenizer from Section 2) rather than the full 2.1G training file, for tractable CPU training time.
 
-Final metrics at step 4999: train_loss 1.4705, val_loss 2.0145 (handout's low-resource target: val_loss ≤2.00, essentially met). Total wall-clock time ~2h38min on an M3 MacBook Air (CPU), with per-step time drifting from ~1.5s to ~2.0s over the run due to thermal throttling on the fanless chassis.
+Final metrics at step 4999: train_loss 1.4705, val_loss 2.0145 (handout's low-resource target: val_loss ≤2.00, essentially met). Total wall-clock time ~2h38min on an M5 MacBook Air (CPU), with per-step time drifting from ~1.5s to ~2.0s over the run due to thermal throttling on the fanless chassis.
 
 Loss curve: train loss decreased smoothly throughout (9.27→1.47). Val loss decreased sharply for the first ~3000 steps (9.27→2.02) then plateaued and began oscillating in a 2.02-2.09 band for the remaining ~2000 steps, while train loss kept improving. This train/val divergence is the expected signature of overfitting on the 20MB downsampled corpus, the model has enough capacity and update steps to start fitting patterns specific to that smaller sample rather than continuing to learn generalizable structure it would need a larger corpus to keep improving on.
 
